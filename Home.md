@@ -1,5 +1,10 @@
-Welcome to the tf_pos_tagging wiki!
+The Sum of the Parts is other than the whole
 
-This is a project of a pos tagger witth neural network
+This project is the exam of Computational Linguistics 
 
-state: on developtment
+CIMeC - university of Trento (TN) - Italy 
+
+developed by:
+
+Patrizio Bellan
+Francesco Mantegna
