@@ -8,3 +8,13 @@ developed by:
 
 Patrizio Bellan
 Francesco Mantegna
+
+
+this wiki is still on developing
+This Project will be improved as soon as possible
+
+interested in? keep in touch!
+write us an email 
+patrizio.bellan@gmail.com
+fmantegna93@gmail.com
+
